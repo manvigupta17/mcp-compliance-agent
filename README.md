@@ -69,6 +69,7 @@ Safety is enforced **outside** the agent, at execution time.
 Agent (reasoning & planning)
 
 ↓
+
 MCP Server (intent & policy enforcement)
 
 ↓
