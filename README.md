@@ -67,9 +67,12 @@ Safety is enforced **outside** the agent, at execution time.
 ## 🧠 System Architecture
 
 Agent (reasoning & planning)
+
 ↓
 MCP Server (intent & policy enforcement)
+
 ↓
+
 ALLOW / BLOCK
 
 
