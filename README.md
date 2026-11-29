@@ -163,6 +163,11 @@ It is considered **successful governance**.
 
 ## ▶️ How to Run
 
+### 0️⃣ Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
 ### 1️⃣ Start MCP Server
 ```bash
 uvicorn mcp_server:app --reload
